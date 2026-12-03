@@ -28,7 +28,7 @@ Download complete model directories from this repository, the [GitHub release](h
 
 ## Reproduce
 
-An Apple Silicon Mac with the Core AI runtime is required to run parity checks. Validated on macOS 27.0.1 (26A434), with CPU specialization. Export uses PyTorch 2.11.0, coreai-torch 0.4.3 and coreai-core 1.0.0b3. GPU, Neural Engine, iOS, and earlier OS releases have **not** been validated. No accelerator latency or energy-efficiency claim is made.
+An Apple Silicon Mac with the Core AI runtime is required to run parity checks. Validated on macOS 27.0.1 (26A434), with CPU specialization. The checked-in assets and reported measurements used PyTorch 2.11.0, coreai-torch 0.4.3 and coreai-core 1.0.0b3; current conversion dependencies are pinned in `uv.lock`. GPU, Neural Engine, iOS, and earlier OS releases have **not** been validated. No accelerator latency or energy-efficiency claim is made.
 
 ```sh
 git clone https://github.com/maxffarrell/speech-enhancement-coreai.git
